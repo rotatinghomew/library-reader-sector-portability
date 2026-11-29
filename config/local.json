@@ -1,0 +1,38 @@
+{
+  "broker": {
+    "port": 7100,
+    "masterKey": "local-dev-master-key-rotate-in-real-deployment"
+  },
+  "idp": {
+    "port": 7101,
+    "issuer": "community-id",
+    "residents": {
+      "resident-uk": {"display": "读者 UK（街道身份 resident-uk）"},
+      "resident-oe": {"display": "读者 OE（街道身份 resident-oe）"},
+      "resident-px": {"display": "读者 PX（街道身份 resident-px）"}
+    }
+  },
+  "clients": {
+    "reader-old": {
+      "secret": "dev-secret-reader-old",
+      "port": 7201,
+      "can_export": true,
+      "can_receive": false,
+      "categories": ["position", "note", "preference"]
+    },
+    "reader-alt": {
+      "secret": "dev-secret-reader-alt",
+      "port": 7202,
+      "can_export": false,
+      "can_receive": false,
+      "categories": ["position", "note", "preference"]
+    },
+    "new-reading": {
+      "secret": "dev-secret-new-reading",
+      "port": 7203,
+      "can_export": false,
+      "can_receive": true,
+      "categories": ["position", "note"]
+    }
+  }
+}
