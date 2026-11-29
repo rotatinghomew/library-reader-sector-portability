@@ -1,0 +1,72 @@
+{
+  "people": [
+    "resident-uk",
+    "resident-oe",
+    "resident-px"
+  ],
+  "old_books": [
+    {
+      "reader_id": "old-12",
+      "category": "position",
+      "item": "bird-guide",
+      "page": 43
+    },
+    {
+      "reader_id": "old-12",
+      "category": "note",
+      "item": "bird-guide",
+      "text": "候鸟"
+    },
+    {
+      "reader_id": "old-37",
+      "category": "position",
+      "item": "farm-guide",
+      "page": 9
+    }
+  ],
+  "envelopes": [
+    {
+      "kind": "authorize",
+      "operation_ref": "handover-44",
+      "client_id": "reader-old",
+      "reader_id": "old-12",
+      "category": [
+        "position"
+      ]
+    },
+    {
+      "kind": "authorize",
+      "operation_ref": "handover-44",
+      "client_id": "new-reading",
+      "reader_id": "new-13",
+      "category": [
+        "position"
+      ]
+    },
+    {
+      "kind": "receipt",
+      "operation_ref": "handover-44",
+      "client_id": "new-reading",
+      "delivery_ref": "received-1"
+    },
+    {
+      "kind": "withdraw",
+      "operation_ref": "handover-44",
+      "client_id": "reader-old",
+      "reader_id": "old-12",
+      "category": [
+        "position"
+      ]
+    },
+    {
+      "kind": "authorize",
+      "operation_ref": "handover-45",
+      "client_id": "reader-old",
+      "reader_id": "old-37",
+      "category": [
+        "position",
+        "note"
+      ]
+    }
+  ]
+}

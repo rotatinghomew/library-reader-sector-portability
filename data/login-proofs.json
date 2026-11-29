@@ -1,0 +1,22 @@
+{
+  "trust": {
+    "community-id": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAZQGiEFlHfg5QOOdlcmsAbKLLbISo3r1ZS2Sw6FDNqak=\n-----END PUBLIC KEY-----\n"
+  },
+  "entries": [
+    {
+      "issuer": "community-id",
+      "payload": "eyJpc3MiOiJjb21tdW5pdHktaWQiLCJhdWQiOiJyZWFkZXItb2xkIiwic3ViIjoicmVzaWRlbnQtdWsiLCJhdXRoZW50aWNhdGVkX2F0IjoxMSwibm9uY2UiOiJvbGQtNDQifQ",
+      "signature": "8TSD0bcNMExua5oHwc5dx96EOHxCWv5G-a3Cfu_F-tjPNjtoW59Q_57RRnojxHoLQYboeCdrKPlfFpKqp2pQDw"
+    },
+    {
+      "issuer": "community-id",
+      "payload": "eyJpc3MiOiJjb21tdW5pdHktaWQiLCJhdWQiOiJuZXctcmVhZGluZyIsInN1YiI6InJlc2lkZW50LXVrIiwiYXV0aGVudGljYXRlZF9hdCI6MTMsIm5vbmNlIjoibmV3LTQ0In0",
+      "signature": "8oRleOZaE_-yf4dhs5SuIGcpK9HDn-5RWSXhVlbHArbZvyVuaSWvYgvXtZzfjGmCHuZJ0oUfH1PHBPav0irDBA"
+    },
+    {
+      "issuer": "community-id",
+      "payload": "eyJpc3MiOiJjb21tdW5pdHktaWQiLCJhdWQiOiJyZWFkZXItb2xkIiwic3ViIjoicmVzaWRlbnQtb2UiLCJhdXRoZW50aWNhdGVkX2F0IjoxNCwibm9uY2UiOiJvbGQtNDUifQ",
+      "signature": "Sqbkvftiij9JfyOQcOU7r5hgUxjaMVAhV6k9BD-vOXqdzu9n21nhDHXQ5dqPhCM-TjY1-4M_vMd8LuvUllMIAw"
+    }
+  ]
+}

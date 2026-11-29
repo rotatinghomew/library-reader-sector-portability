@@ -1,0 +1,36 @@
+{
+  "register": [
+    {
+      "client_id": "reader-old",
+      "controller": "willow",
+      "sector": "sector-a",
+      "entry": "https://books-old.invalid"
+    },
+    {
+      "client_id": "reader-alt",
+      "controller": "willow",
+      "sector": "sector-a",
+      "entry": "https://mobile-books.invalid"
+    },
+    {
+      "client_id": "new-reading",
+      "controller": "reed",
+      "sector": "sector-b",
+      "entry": "https://reading.invalid"
+    }
+  ],
+  "scope_changes": [
+    {
+      "client_id": "reader-old",
+      "entry": "https://north-books.invalid",
+      "controller": "willow",
+      "sector": "sector-a"
+    },
+    {
+      "client_id": "new-reading",
+      "controller": "reed",
+      "sector": "sector-b",
+      "entry": "https://north-books.invalid"
+    }
+  ]
+}
